@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reg.Form</title>
+    <link rel="icon" href="image.png" />
+    <style>
+      * {
+        background-color: rgb(0, 53, 128);
+        color: yellow;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Course Reg. Form</h1>
+
+    <form style="width: 450px;">
+        <fieldset>
+            <legend style="color: chartreuse;">Personal details</legend>
+            <table>
+            <tr>
+                <td><lable for="firstname">First Name</lable></td>
+                <td> <input type="text" placeholder="Eg :Parveen" maxlength="12" minlength="4" required/></td>
+            </tr>
+            <tr>
+                <td><label type="surname">Surname</label></td>
+                <td><input type="type" placeholder="Ex:Gagguturu" /></td>
+            </tr>
+            <tr>
+                <td><lable for="mobnum">Mobile number</lable></td>
+                <td><input type="tel" placeholder="Ex:987-654-3210" required/></td>
+            </tr>
+            <tr>
+                <td><lable for="email">Email</lable></td>
+                <td><input type="email" placeholder="parveen@gmail.com" required/></td>
+            </tr>
+            <tr>
+                <td><lable for="password">Password</lable></td>
+                <td><input type="password" placeholder="min 4 characters" required/></td>
+            </tr>
+            <tr>
+                <td><lable for="cofword">Confirm Password</lable></td>
+                <td><input type="password" placeholder="min 4 characters" required/></td>
+            </tr>
+            <tr>
+                <td><lable for="dod">DOB</lable></td>
+                <td><input type="date" /><br /></td>
+            </tr>
+            <tr>
+                <td><lable for="genger">Gender</lable></td>
+                <td><input name="gender" type="radio" value="Male" /><lable>Male</lable>
+
+      <input name="gender" type="radio" value="Female" /><label>Female</label>
+
+      <input name="gender" type="radio" value="Custom" /><lable>Custom</lable></td>
+            </tr>
+            <tr>
+                <td><lable for="country">Select Country</lable></td>
+                <td><select>
+        <option>--select country--</option>
+        <option value="india">INDIA</option>
+        <option value="usa">USA</option>
+        <option value="uk">UK</option></select
+      ></td>
+            </tr>
+            <tr>
+                <td><lable for="pic">Upload Picture</Picture></lable></td>
+                <td><input type="file" multiple/><br></td>
+            </tr>
+        </table>
+         <input type="reset"/>
+        </fieldset>
+       
+        
+        <fieldset>
+            <legend style="color: chartreuse;">Personal details</legend>
+            <table>
+            <tr>
+                <td><lable for="course">Select Course</lable></td>
+                <td><select>
+                    <option value="">Python Full Stack</option>
+                    <option value="">Java Full Stack</option>
+                    <option value="">Data Science</option>
+                    <option value="">Internet Of Things</option>
+                    <option value="">Blockchain Technology</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td><lable for="delivery">Delivery Mode</lable></td>
+                <td><input name="delivery" type="radio" value="ONLINE"/><lable>ONLINE</lable>
+                    <input name="delivery" type="radio" value="OFFLINE"/><lable>OFFLINE</lable>
+            </tr>
+            <tr>
+                <td><lable for="">Give your Feedback</lable></td>
+                <td><textarea style="resize: none;" rows="5" cols="35" name="feeback" id="" maxlength="25"></textarea></td>
+            </tr>
+            
+        </table>
+        <input type="submit"/>
+    </fieldset>
+        
+        
+    </form>
+  </body>
+</html>
